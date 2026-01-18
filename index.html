@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Optima IA - Automatización de Procesos</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Roboto:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0A2540", // Navy blue from logo
+              secondary: "#22C55E", // Vibrant green from logo
+              "background-light": "#FFFFFF",
+              "background-dark": "#05111D",
+              "card-light": "#F8FAFC",
+              "card-dark": "#0F172A",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              body: ["Roboto", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem",
+              'xl': "1rem",
+            },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-body selection:bg-secondary/30">
+<header class="fixed top-0 w-full z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center">
+<img alt="Optima IA Logo" class="h-20" src="images/logo_optima.png"/>
+</div>
+<nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+<a class="hover:text-secondary transition-colors" href="#problemas">Problemas</a>
+<a class="hover:text-secondary transition-colors" href="#solucion">Solución</a>
+<a class="hover:text-secondary transition-colors" href="#proceso">Cómo funciona</a>
+<a class="hover:text-secondary transition-colors" href="#precios">Planes</a>
+<a class="bg-primary text-white px-6 py-2.5 rounded hover:opacity-90 transition-all font-display text-base" href="#">Agenda una llamada</a>
+</nav>
+<button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" id="dark-mode-toggle">
+<span class="material-symbols-outlined block dark:hidden">dark_mode</span>
+<span class="material-symbols-outlined hidden dark:block">light_mode</span>
+</button>
+</div>
+</header>
+<section class="relative pt-40 pb-20 overflow-hidden bg-grid-pattern">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-secondary/10 text-secondary border border-secondary/20 mb-8 animate-fade-in">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="text-xs font-bold uppercase tracking-wider">Agencia de IA en WhatsApp</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-display font-extrabold text-primary dark:text-white leading-[1.1] mb-8 max-w-4xl mx-auto">
+                Automatizamos tu WhatsApp / telegram para que <span class="text-secondary">no pierdas clientes</span>
+</h1>
+<p class="text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mb-12 font-light">
+                Atiende a cientos de clientes simultáneamente con inteligencia artificial que habla como tú. Disponibilidad total, cierre de ventas y soporte 24/7.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="btn-hover bg-primary dark:bg-secondary text-white dark:text-primary px-8 py-4 rounded-xl font-display font-bold text-lg flex items-center shadow-xl shadow-primary/10 dark:shadow-secondary/10" href="#">
+                    Agenda una llamada
+                    <span class="material-symbols-outlined ml-2">calendar_today</span>
+</a>
+<a class="px-8 py-4 rounded-xl font-display font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#proceso">
+                    Ver cómo funciona
+                </a>
+</div>
+</div>
+</section>
+<section class="py-24 bg-card-light dark:bg-slate-900/50" id="problemas">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-display font-bold mb-4">¿Tu negocio sufre estos problemas?</h2>
+<div class="h-1.5 w-20 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-white dark:bg-card-dark p-8 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm flex items-start space-x-6">
+<div class="bg-red-100 dark:bg-red-900/30 p-4 rounded-xl text-red-600">
+<span class="material-symbols-outlined text-4xl leading-none">timer_off</span>
+</div>
+<div>
+<h3 class="text-xl font-display font-bold mb-3">Respuestas tardías</h3>
+<p class="text-slate-600 dark:text-slate-400">El 50% de las ventas van al proveedor que responde primero. Si tardas más de 5 minutos, ya lo perdiste.</p>
+</div>
+</div>
+<div class="bg-white dark:bg-card-dark p-8 rounded-2xl border border-slate-100 dark:border-slate-800 shadow-sm flex items-start space-x-6">
+<div class="bg-red-100 dark:bg-red-900/30 p-4 rounded-xl text-red-600">
+<span class="material-symbols-outlined text-4xl leading-none">person_remove</span>
+</div>
+<div>
+<h3 class="text-xl font-display font-bold mb-3">Clientes perdidos</h3>
+<p class="text-slate-600 dark:text-slate-400">Consultas fuera de horario o en fines de semana que nadie atiende se traducen en dinero tirado a la basura.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24" id="solucion">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl font-display font-extrabold mb-6 leading-tight">La solución inteligente para escalar tu atención</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 mb-8">No contrates más personal, entrena a una IA con el conocimiento de tu negocio.</p>
+<ul class="space-y-6">
+<li class="flex items-start space-x-4">
+<div class="flex-shrink-0 bg-secondary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+</div>
+<div>
+<h4 class="font-display font-bold">Asistente inteligente</h4>
+<p class="text-slate-600 dark:text-slate-400">Entiende el lenguaje natural, resuelve dudas complejas y califica prospectos automáticamente.</p>
+</div>
+</li>
+<li class="flex items-start space-x-4">
+<div class="flex-shrink-0 bg-secondary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+</div>
+<div>
+<h4 class="font-display font-bold">Disponibilidad 24/7</h4>
+<p class="text-slate-600 dark:text-slate-400">Tu negocio nunca cierra. Tu IA atiende a las 3 AM con la misma eficiencia que a las 10 AM.</p>
+</div>
+</li>
+<li class="flex items-start space-x-4">
+<div class="flex-shrink-0 bg-secondary/10 p-2 rounded-lg">
+<span class="material-symbols-outlined text-secondary">trending_up</span>
+</div>
+<div>
+<h4 class="font-display font-bold">Escalabilidad total</h4>
+<p class="text-slate-600 dark:text-slate-400">Maneja 10 o 10,000 conversaciones al mismo tiempo sin degradar la calidad del servicio.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="relative">
+<div class="absolute -inset-4 bg-secondary/20 rounded-full blur-3xl opacity-30"></div>
+<div class="relative bg-card-light dark:bg-card-dark rounded-3xl p-6 shadow-2xl border border-slate-200 dark:border-slate-800">
+<div class="space-y-4">
+<div class="flex justify-end">
+<div class="bg-primary text-white p-3 rounded-2xl rounded-tr-none max-w-[80%] text-sm">
+                                    Hola, ¿tienen stock del servicio pro?
+                                </div>
+</div>
+<div class="flex justify-start">
+<div class="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl rounded-tl-none max-w-[80%] text-sm border border-secondary/30">
+                                    ¡Hola! Sí, tenemos disponibilidad inmediata para el Plan Pro. ¿Te gustaría conocer los beneficios o prefieres agendar una demo?
+                                </div>
+</div>
+<div class="flex justify-end">
+<div class="bg-primary text-white p-3 rounded-2xl rounded-tr-none max-w-[80%] text-sm">
+                                    ¿Incluye soporte técnico?
+                                </div>
+</div>
+<div class="flex justify-start">
+<div class="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl rounded-tl-none max-w-[80%] text-sm border border-secondary/30">
+                                    Absolutamente. El Plan Pro incluye soporte prioritario 24/7 y un asesor dedicado. ¿Agendamos?
+                                </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-card-light dark:bg-slate-900/50" id="proceso">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-display font-bold mb-4">Tu automatización en 3 pasos</h2>
+<div class="h-1.5 w-20 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid md:grid-cols-3 gap-12 relative">
+<div class="text-center relative">
+<div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold shadow-lg shadow-primary/20">1</div>
+<h3 class="text-xl font-display font-bold mb-3">Diagnóstico</h3>
+<p class="text-slate-600 dark:text-slate-400">Analizamos tu flujo actual y definimos los objetivos de automatización.</p>
+</div>
+<div class="text-center relative">
+<div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold shadow-lg shadow-primary/20">2</div>
+<h3 class="text-xl font-display font-bold mb-3">Entrenamiento</h3>
+<p class="text-slate-600 dark:text-slate-400">Alimentamos a la IA con tu información, tono de voz y reglas de negocio.</p>
+</div>
+<div class="text-center relative">
+<div class="w-16 h-16 bg-secondary text-white rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold shadow-lg shadow-secondary/20">3</div>
+<h3 class="text-xl font-display font-bold mb-3">Despliegue</h3>
+<p class="text-slate-600 dark:text-slate-400">Conectamos la IA a tu WhatsApp y empezamos a recibir clientes en piloto automático.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24" id="precios">
+<div class="max-w-5xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-display font-bold mb-4">Planes diseñados para crecer</h2>
+<div class="h-1.5 w-20 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-white dark:bg-card-dark p-10 rounded-3xl border border-slate-200 dark:border-slate-800 flex flex-col">
+<div class="mb-8">
+<h3 class="text-xl font-display font-bold text-slate-500 dark:text-slate-400 mb-2">Plan Start</h3>
+<div class="flex items-baseline">
+<span class="text-4xl font-display font-extrabold">$299</span>
+<span class="text-slate-500 ml-2">/mes</span>
+</div>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Hasta 500 chats mensuales</span>
+</li>
+<li class="flex items-center space-x-3 text-slate-400">
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-700 text-xl">check_circle</span>
+<span>IA básica con FAQ</span>
+</li>
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Integración WhatsApp Direct</span>
+</li>
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Soporte por email</span>
+</li>
+</ul>
+<a class="block text-center py-4 rounded-xl border-2 border-primary dark:border-secondary font-display font-bold text-primary dark:text-secondary hover:bg-primary hover:text-white dark:hover:bg-secondary dark:hover:text-primary transition-all" href="#">
+                        Seleccionar Start
+                    </a>
+</div>
+<div class="bg-primary p-10 rounded-3xl border border-primary relative flex flex-col text-white transform scale-105 shadow-2xl shadow-primary/20">
+<div class="absolute top-0 right-10 -translate-y-1/2 bg-secondary text-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Recomendado</div>
+<div class="mb-8">
+<h3 class="text-xl font-display font-bold text-slate-300 mb-2">Plan Pro</h3>
+<div class="flex items-baseline">
+<span class="text-4xl font-display font-extrabold">$699</span>
+<span class="text-slate-300 ml-2">/mes</span>
+</div>
+</div>
+<ul class="space-y-4 mb-10 flex-grow">
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Conversaciones ilimitadas</span>
+</li>
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>IA Avanzada (Ventas y Reservas)</span>
+</li>
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Integración con tu CRM</span>
+</li>
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Soporte Prioritario 24/7</span>
+</li>
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Reportes de Analytics</span>
+</li>
+</ul>
+<a class="block text-center py-4 rounded-xl bg-secondary font-display font-bold text-primary hover:brightness-110 transition-all" href="#">
+                        Seleccionar Pro
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-primary dark:bg-black relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full opacity-10">
+<img alt="background pattern" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2nbFp5Xq0oCFW8CQcTx4S9974vI8w8vKRM1FsObBzOF6Mz4HNN2uxEor7vKjLOaWBl49R-2QpQEeSP1g19xj-yjaGwtV3uvdCQPfkaZQ2YVjHEthrRH53HzDWS_xVJBRJcFSYeG1Fr10ucrJdJKOjPy4ACrm-1NNj40Hj5H5A2Yi8QLledgvi1qqitQBsXcBivfKsGzSqzPDDWPTakWcvaNFVKwqeIbXu5FYJRMRd07J0efk5V3Bjc0ZVOg0hPi0YYSizP8pzlQLn"/>
+</div>
+<div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+<h2 class="text-4xl md:text-5xl font-display font-extrabold text-white mb-8">¿Listo para transformar tu atención al cliente?</h2>
+<p class="text-xl text-slate-300 mb-12">No dejes que otro cliente se vaya a la competencia. Agenda tu llamada gratuita hoy mismo.</p>
+<a class="btn-hover inline-flex items-center bg-secondary text-primary px-10 py-5 rounded-2xl font-display font-bold text-xl shadow-2xl" href="#">
+                Agenda una llamada ahora
+                <span class="material-symbols-outlined ml-3">arrow_forward</span>
+</a>
+<p class="mt-8 text-slate-400 text-sm">Sin compromisos • Consulta gratuita de 15 min</p>
+</div>
+</section>
+<footer class="py-12 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+<div class="flex items-center">
+<img alt="Optima IA Logo" class="h-12 opacity-80" src="images/logo_optima.png"/>
+</div>
+<div class="text-sm text-slate-500 dark:text-slate-400">
+                © 2024 Optima IA. Todos los derechos reservados.
+            </div>
+<div class="flex space-x-6">
+<a class="text-slate-400 hover:text-primary dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="text-slate-400 hover:text-primary dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</footer>
+<script src="js/main.js"></script>
+
+</body></html>

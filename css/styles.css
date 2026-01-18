@@ -1,0 +1,16 @@
+.bg-grid-pattern {
+  background-image: radial-gradient(circle, #00000010 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.dark .bg-grid-pattern {
+  background-image: radial-gradient(circle, #ffffff08 1px, transparent 1px);
+}
+
+.btn-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-hover:hover {
+  transform: translateY(-2px);
+}
